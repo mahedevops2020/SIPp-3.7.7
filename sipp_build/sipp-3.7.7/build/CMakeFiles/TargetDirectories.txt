@@ -1,0 +1,8 @@
+/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/sipp.dir
+/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/sipp_unittest.dir
+/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/edit_cache.dir
+/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/rebuild_cache.dir
+/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/list_install_components.dir
+/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/install.dir
+/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/install/local.dir
+/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/install/strip.dir

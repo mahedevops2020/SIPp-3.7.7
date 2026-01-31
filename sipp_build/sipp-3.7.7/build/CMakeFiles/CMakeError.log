@@ -1,0 +1,47 @@
+Determining if the include file sys/endian.h exists failed with the following output:
+Change Dir: /workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_c504a/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_c504a.dir/build.make CMakeFiles/cmTC_c504a.dir/build
+gmake[1]: Entering directory '/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_c504a.dir/CheckIncludeFile.c.o
+/usr/bin/cc    -o CMakeFiles/cmTC_c504a.dir/CheckIncludeFile.c.o -c /workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/CMakeTmp/CheckIncludeFile.c
+/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/CMakeTmp/CheckIncludeFile.c:1:10: fatal error: sys/endian.h: No such file or directory
+    1 | #include <sys/endian.h>
+      |          ^~~~~~~~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_c504a.dir/build.make:78: CMakeFiles/cmTC_c504a.dir/CheckIncludeFile.c.o] Error 1
+gmake[1]: Leaving directory '/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_c504a/fast] Error 2
+
+
+
+Determining if the le16toh exist failed with the following output:
+Change Dir: /workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_c4146/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_c4146.dir/build.make CMakeFiles/cmTC_c4146.dir/build
+gmake[1]: Entering directory '/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_c4146.dir/CheckSymbolExists.c.o
+/usr/bin/cc    -o CMakeFiles/cmTC_c4146.dir/CheckSymbolExists.c.o -c /workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/CMakeTmp/CheckSymbolExists.c:2:10: fatal error: sys/endian.h: No such file or directory
+    2 | #include <sys/endian.h>
+      |          ^~~~~~~~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_c4146.dir/build.make:78: CMakeFiles/cmTC_c4146.dir/CheckSymbolExists.c.o] Error 1
+gmake[1]: Leaving directory '/workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_c4146/fast] Error 2
+
+
+File /workspace/Documents/DevOps/sipp/sipp_build/sipp-3.7.7/build/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <sys/endian.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef le16toh
+  return ((int*)(&le16toh))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
