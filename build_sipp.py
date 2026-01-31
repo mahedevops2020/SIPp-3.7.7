@@ -11,7 +11,11 @@ import json
 import urllib.request
 import tarfile
 import shutil
+import ssl
 from pathlib import Path
+
+# Disable SSL certificate verification for urllib (common in WSL/restricted environments)
+ssl._create_default_https_context = ssl._create_unverified_context
 
 
 class Colors:
